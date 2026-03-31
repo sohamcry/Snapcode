@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Snapcode Generator</title>
+</head>
+<body>
+  <h1>Snapcode Generator</h1>
+  <input type="text" id="username" placeholder="Enter Snapchat username">
+  <button onclick="generate()">Generate</button>
+  <br><br>
+  <img id="snapcode" />
+
+  <script src="script.js"></script>
+</body>
+</html>
